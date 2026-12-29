@@ -5,10 +5,18 @@
 
 <!-- Typing Animation -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
+  <a href="https://werzingerma.github.io/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=600&height=100&lines=%3E+AI+%26+Data+Science+Engineer+from+Germany;%3E+Python+%7C+TypeScript+%7C+Java+%7C+Rust;%3E+print(%22Hello+World%22);" alt="AI &amp; Data Science Engineer from Germany · Python, TypeScript, Java, Rust" />
   </a>
 </div>
+
+<p align="center">
+  <strong>
+    <a href="https://werzingerma.github.io/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://werzingerma.github.io/#projekte">Projects</a> &nbsp;·&nbsp;
+    <a href="https://werzingerma.github.io/#baum">Engineering Atlas</a>
+  </strong>
+</p>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=werzingerma&style=for-the-badge&color=8B5CF6&label=VISITORS" alt="Profile views" />
